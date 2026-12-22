@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si usas este código, cítalo así."
+title: "Métodos de aforo de fuentes de agua: código de la guía HydroPacha G002"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Cisneros Aguirre
+    given-names: Yomer
+repository-code: "https://github.com/cisneros-hydro/hydropacha-g002"
